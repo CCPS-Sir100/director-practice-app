@@ -1,0 +1,272 @@
+:root {
+  color-scheme: light;
+  --ink: #17201f;
+  --muted: #65716f;
+  --line: #d9e2df;
+  --paper: #fbfdfb;
+  --panel: #ffffff;
+  --brand: #1b4d4a;
+  --brand-2: #c84630;
+  --accent: #f0b429;
+  --soft: #edf7f4;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+button, select, textarea {
+  font: inherit;
+}
+
+button {
+  min-height: 44px;
+  border: 1px solid var(--brand);
+  border-radius: 8px;
+  background: var(--brand);
+  color: white;
+  padding: 0 14px;
+  font-weight: 700;
+}
+
+button:disabled {
+  opacity: .45;
+}
+
+.app-shell {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 16px;
+  padding-bottom: 40px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 14px;
+}
+
+.kicker, .section-label {
+  margin: 0 0 6px;
+  color: var(--brand-2);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(22px, 7vw, 34px);
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 12px 0 18px;
+  font-size: 22px;
+  line-height: 1.45;
+}
+
+h3 {
+  margin: 0 0 8px;
+}
+
+.icon-btn {
+  width: 44px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+.practice-panel, .recorder, .tabs, .feedback {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 8px 22px rgba(23, 32, 31, .05);
+}
+
+.question-meta, .picker-band, .record-row, .actions, .tab-buttons, .stats {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.question-meta span, .stats span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--brand);
+  font-weight: 800;
+}
+
+.actions button:nth-child(2), #playBtn, #scoreBtn, .tab-buttons button {
+  background: white;
+  color: var(--brand);
+}
+
+.picker-band {
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.wheel-row {
+  display: grid;
+  grid-template-columns: 76px 76px minmax(82px, 1fr);
+  gap: 8px;
+  align-items: center;
+}
+
+.wheel {
+  height: 52px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: var(--ink);
+  text-align: center;
+  font-size: 24px;
+  font-weight: 900;
+  padding: 0 10px;
+}
+
+.recorder, .tabs, .feedback {
+  margin-top: 14px;
+}
+
+.record-btn {
+  background: var(--brand-2);
+  border-color: var(--brand-2);
+}
+
+textarea {
+  width: 100%;
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+audio {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.hint {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.feedback {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 14px;
+}
+
+.score-card {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  min-height: 92px;
+  border-radius: 8px;
+  background: #fff6db;
+  color: #7c4a00;
+  font-weight: 900;
+}
+
+#scoreValue {
+  font-size: 34px;
+}
+
+#suggestions {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.65;
+}
+
+.tab-buttons {
+  margin-bottom: 12px;
+}
+
+.tab-buttons button {
+  flex: 1;
+  min-width: 120px;
+}
+
+.tab-buttons button.active {
+  background: var(--brand);
+  color: white;
+}
+
+.tab-view {
+  line-height: 1.75;
+}
+
+.answer-block {
+  white-space: pre-wrap;
+}
+
+.outline-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.outline-list li {
+  margin: 8px 0;
+}
+
+.weak-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+.weak-item:first-child {
+  border-top: 0;
+}
+
+.weak-item p {
+  margin: 0;
+}
+
+.weak-item small {
+  color: var(--muted);
+}
+
+@media (max-width: 520px) {
+  .app-shell {
+    padding: 12px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .record-row button, .actions button {
+    flex: 1;
+  }
+
+  .feedback {
+    grid-template-columns: 1fr;
+  }
+
+  .wheel-row {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}

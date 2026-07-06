@@ -1,0 +1,16 @@
+{
+  "name": "115年度第189B期國民小學主任儲訓D班",
+  "short_name": "主任儲訓D班",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbfdfb",
+  "theme_color": "#1b4d4a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
